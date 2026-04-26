@@ -1,0 +1,40 @@
+# --- Python ---------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtualenvs ----------------------------------------------------
+.venv/
+venv/
+env/
+
+# --- mise -----------------------------------------------------------
+.mise.local.toml
+
+# --- IDE / editor ---------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# --- CadQuery / CAD scratch -----------------------------------------
+*.brep
+*.iges
+*.igs
+.cq_cache/
+
+# --- Build / slicer leftovers ---------------------------------------
+*.gcode
+*.3mf
+*.bbl
+build/
+dist/
+
+# Exports are intentionally NOT ignored — STL/STEP are committed
+# alongside the code so that consumers can grab them without running
+# CadQuery. Drop a line here if that policy changes.
